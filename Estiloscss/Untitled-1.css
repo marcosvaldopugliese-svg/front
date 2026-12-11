@@ -5,7 +5,7 @@
 .morado { color : purple;}
 
 body {
-  background-image: url("C:/Users/Marco/Downloads/Proyectos/Background/Background_argentina.jpg");
+  background-image: url("./Background/Background_argentina.jpg");
   background-size: cover;
   font-family: Arial, sans-serif;
   margin: 0;

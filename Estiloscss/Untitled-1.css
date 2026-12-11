@@ -1,0 +1,489 @@
+.rojo { color : red;}
+.azul { color : blue;}
+.verde { color : green;}
+.naranja { color : orange;}
+.morado { color : purple;}
+
+body {
+  background-image: url("C:/Users/Marco/Downloads/Proyectos/Background/Background_argentina.jpg");
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 10px;
+}
+
+
+
+.azul {
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.azul {
+  text-decoration: underline;
+}
+
+.rojo {
+  text-decoration: underline;
+}
+
+.verde {
+  text-decoration: underline;
+}
+
+.naranja {
+  text-decoration: underline;
+}
+
+.morado {
+  text-decoration: underline;
+}
+
+.imagen_tamaño {
+    width: 300px;
+    height: auto;
+}
+
+
+/* CONFIGURACION GENERAL */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* COLORES */
+
+.rojo {
+    color: red;
+}
+
+.azul {
+    color: blue;
+}
+
+.verde {
+    color: green;
+}
+
+.naranja {
+    color: orange;
+}
+
+.morado {
+    color: purple;
+}
+
+/* TITULO */
+
+.encabezado {
+    width: 94%;
+    margin: 0 auto 20px auto;
+    border: 5px solid #ed2635;
+    min-height: 90px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* TITULO */
+.encabezado {
+    background-color: #b1d7f3;
+}
+
+/* INGREDIENTES */
+.ingredientes {
+    background-color: #b1d7f3;
+}
+
+/* PREPARACION */
+.preparacion {
+    background-color: #b1d7f3;
+}
+
+.enlaces {
+    background-color: #b1d7f3;
+}
+
+
+.encabezado h1 {
+    font-size: 2.5rem;
+    margin: 15px;
+}
+
+/* MAQUETADO PRINCIPAL */
+
+.maquetado {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 10px;
+    align-items: stretch;
+}
+
+/* COLUMNA IZQUIERDA */
+
+.section {
+    display: grid;
+    grid-template-rows: auto auto 150px;
+    gap: 10px;
+    min-width: 0;
+}
+
+/* INGREDIENTES */
+
+.ingredientes {
+    border: 5px solid #ed2635;
+    padding: 20px 30px;
+    min-width: 0;
+}
+
+.ingredientes h2 {
+    margin-top: 10px;
+}
+
+.ingredientes ul {
+    line-height: 1.7;
+}
+
+/* PREPARACION */
+
+.preparacion {
+    border: 5px solid #ed2635;
+    padding: 20px 30px;
+    min-width: 0;
+}
+
+.preparacion ol {
+    line-height: 1.8;
+}
+
+/* IMAGEN Y MAPA */
+
+.fotos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    min-height: 150px;
+}
+
+.foto {
+    border: 5px solid #ed2635;
+    overflow: hidden;
+    min-width: 0;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.foto iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+/* COLUMNA DERECHA: VIDEOS */
+
+.aside {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr);
+    gap: 10px;
+    min-width: 0;
+}
+
+.videos {
+    border: 5px solid #ed2635;
+    padding: 5px;
+    min-height: 150px;
+    overflow: hidden;
+}
+
+.videos iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 140px;
+    border: 0;
+    display: block;
+}
+
+/* ENLACES INFERIORES */
+
+.enlaces {
+    width: 100%;
+    border: 5px solid #ed2635;
+    margin-top: 15px;
+    padding: 20px 30px;
+}
+
+.enlaces h2 {
+    margin-top: 5px;
+}
+
+.lista-enlaces {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.lista-enlaces a {
+    color: blue;
+    text-decoration: none;
+}
+
+.lista-enlaces a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* ADAPTACION A PANTALLAS PEQUEÑAS */
+
+@media (max-width: 700px) {
+
+    .maquetado {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        grid-template-rows: auto auto 150px;
+    }
+
+    .aside {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(3, 180px);
+    }
+
+    .encabezado h1 {
+        font-size: 1.8rem;
+    }
+
+    .ingredientes,
+    .preparacion {
+        padding: 15px;
+    }
+
+    .lista-enlaces {
+        flex-direction: column;
+    }
+}
+
+
+.foto {
+    width: 100%;
+    height: 375px;
+}
+
+.foto {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.titulo {
+  font-family: "Trebuchet MS", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.redes {
+  display: flex;
+  justify-content: center; /* Centra las imágenes horizontalmente */
+  align-items: center;     /* Las alinea verticalmente */
+  gap: 16px;               /* Espacio entre cada imagen */
+}
+
+.redes img {
+  width: 200px;            /* Ajusta el ancho según necesites */
+  height: auto;            /* Mantiene la proporción original */
+}
+
+
+.logo {
+    display: flex;
+    flex-direction: row ;
+    justify-content: flex-start;
+    align-items: center ;
+    gap: 20px;
+}
+
+.logo img {
+    position: static;
+    float: none;
+    order: -1;
+    width: 100px;
+    height: 100px;
+    margin: 0;
+}
+
+.logo h1 {
+    margin: 0 ;
+}
+
+.imagen-brillo {
+  width: 100px;
+  transition: filter 0.3s ease;
+}
+
+.imagen-brillo:hover {
+  filter: brightness(1.25); /* 1 es normal; más de 1 aclara y da brillo */
+}
+
+.menu-recetas {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    width: 90%;
+    margin: 15px auto;
+
+    padding: 25px;
+
+    background-color: lightblue;
+    border: 5px solid crimson;
+}
+
+/* BOTONES */
+.boton-receta {
+    background-color: blue;
+    color: white;
+
+    border: none;
+    padding: 15px 35px;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+/* CAMBIO DE COLOR AL PASAR EL CURSOR */
+.boton-receta:hover {
+    background-color: crimson;
+    color: white;
+    transform: scale(1.08);
+}
+
+.logo {
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+}
+
+.contenedor-tarjetas {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 40px;
+}
+
+/* CADA TARJETA */
+.tarjeta {
+    width: 280px;
+    background-color: lightblue;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0px 3px 10px rgba(0, 0, 0, 0.2);
+
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* IMAGEN */
+.tarjeta img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+/* CONTENIDO */
+.contenido {
+    padding: 15px;
+}
+
+.contenido h3 {
+    font-size: 22px;
+    margin: 5px 0 12px;
+    color: #333;
+}
+
+.contenido p {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* BOTÓN */
+.contenido a {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    padding: 12px 16px;
+    border-radius: 5px;
+    margin-top: 5px;
+    transition: background-color 0.3s;
+}
+
+/* EFECTO DEL BOTÓN */
+.contenido a:hover {
+    background-color: blue;
+}
+
+/* EFECTO DE LA TARJETA */
+.tarjeta:hover {
+    transform: translateY(-10px);
+    box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ADAPTACIÓN A CELULARES */
+@media (max-width: 600px) {
+    .contenedor-tarjetas {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.modo-oscuro {
+    background-color: black;
+    color: white;
+}
+
+/* Cambiar el color de los títulos */
+.modo-oscuro h1,
+.modo-oscuro h2,
+.modo-oscuro h3,
+.modo-oscuro p,
+.modo-oscuro a,
+.modo-oscuro li {
+    color: rgb(0, 0, 0);
+}

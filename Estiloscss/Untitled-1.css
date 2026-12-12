@@ -5,10 +5,7 @@
 .morado { color : purple;}
 
 body {
-  background-image: url("./Background/Background_argentina.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
+   background-color: #f0f4f8;
 }
 
 
